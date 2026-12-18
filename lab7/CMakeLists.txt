@@ -1,0 +1,9 @@
+add_executable(lab7_udp_server udp_server.cpp)
+add_executable(lab7_udp_client udp_client.cpp)
+add_executable(lab7_tcp_server tcp_server.cpp)
+add_executable(lab7_tcp_client tcp_client.cpp)
+
+set_target_properties(lab7_udp_server PROPERTIES OUTPUT_NAME udp_server)
+set_target_properties(lab7_udp_client PROPERTIES OUTPUT_NAME udp_client)
+set_target_properties(lab7_tcp_server PROPERTIES OUTPUT_NAME tcp_server)
+set_target_properties(lab7_tcp_client PROPERTIES OUTPUT_NAME tcp_client)
